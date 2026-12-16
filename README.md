@@ -3,4 +3,7 @@
 - [x] Introduction
 - [x] Data Types
 - [x] Variables
-- [ ] Operators
+- [x] Operators
+- [x] Strings
+- [ ] Modules
+- [ ] Packages
