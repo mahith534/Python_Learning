@@ -189,5 +189,6 @@ print("title():", text.title())
 # Returns 'Hello World'
 print("upper():", text.upper())
 # Returns 'HELLO WORLD'
+text3 = "123"
 print("zfill():", text3.zfill(5))
 # Returns '00123', Pads with zeros on the left, to fill the width.
