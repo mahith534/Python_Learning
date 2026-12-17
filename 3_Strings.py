@@ -27,14 +27,17 @@ print(a)
 # sed do eiusmod tempor incididunt
 # ut labore et dolore magna aliqua.
 
+# String Index
 a = "Hello, World!"
 print(a[1])
 # e
 
+# String Length
 a = "Hello, World!"
 print(len(a))
 # 13
 
+# String Slicing
 b = "Hello, World!"
 print(b[2:5])
 # llo
@@ -44,6 +47,8 @@ print(b[2:])
 # llo, World!
 print(b[-5:-2])
 # orld
+
+# String Methods
 print(b.upper())
 # HELLO, WORLD!
 print(b.lower())
@@ -54,6 +59,7 @@ print(b.replace("H", "J"))
 # Jello, World!
 print(b.split(","))
 
+# String concatenation
 a = "Hello"
 b = "World"
 c = a + b
@@ -63,10 +69,12 @@ d = a + " " + b
 print(d)
 # Hello World
 
+# Format Strings
 age = 22
 txt = f"My name is Mahith, I am {age:.2f}"
 print(txt)
 
+# Escape Characters
 txt = "We \tare \nthe \rso-\bcalled \"Vikings\" \\from the north."
 print(txt)
 # \r rewrites the part of the string after it, so the output will be:
@@ -80,6 +88,7 @@ print("\110") # H
 print("\x48") # Hexadecimal Value
 # H
 
+# More String Methods 
 text = "hello world"
 print("capitalize():", text.capitalize())
 # Returns 'Hello world'

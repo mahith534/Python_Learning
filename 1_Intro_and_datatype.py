@@ -1,3 +1,4 @@
+#Intro and Datatype
 print('"hello"')
 # "hello"
 print(type("hello"))

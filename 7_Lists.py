@@ -1,3 +1,4 @@
+# Lists
 thislist = ["apple", "banana", "cherry", "apple", "cherry"]
 print(thislist)
 # ['apple', 'banana', 'cherry', 'apple', 'cherry']
@@ -38,6 +39,7 @@ thislist[1:3] = ["watermelon"]
 print(thislist)
 # ['apple', 'watermelon']
 
+# List methods
 thislist = ["apple", "banana", "cherry"]
 thislist.insert(2, "watermelon")
 print(thislist)
@@ -96,6 +98,7 @@ thislist.clear()
 print(thislist)
 # []
 
+# Iterate through List
 thislist = ["apple", "banana", "cherry"]
 for x in thislist:
   print(x)
@@ -103,6 +106,7 @@ for x in thislist:
 # banana
 # cherry
 
+# Iterate with index
 thislist = ["apple", "banana", "cherry"]
 for i in range(len(thislist)):
   print(thislist[i])
@@ -110,6 +114,7 @@ for i in range(len(thislist)):
 # banana
 # cherry
 
+# Iterate with While
 thislist = ["apple", "banana", "cherry"]
 i = 0
 while i < len(thislist):
@@ -119,6 +124,7 @@ while i < len(thislist):
 # banana
 # cherry
 
+# Iterate with List Comprehension
 thislist = ["apple", "banana", "cherry"]
 [print(x) for x in thislist]
 # apple
@@ -130,16 +136,19 @@ newlist = [x for x in fruits if "a" in x]
 print(newlist)
 # ['apple', 'banana', 'mango']
 
+# List Sort
 thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
 thislist.sort()
 print(thislist)
 # ['banana', 'kiwi', 'mango', 'orange', 'pineapple']
 
+# Reverse Sort
 thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
 thislist.sort(reverse = True)
 print(thislist)
 # ['pineapple', 'orange', 'mango', 'kiwi', 'banana']
 
+# Custom sort with Key
 def myfunc(n):
   return abs(n - 50)
 
@@ -148,21 +157,25 @@ thislist.sort(key = myfunc)
 print(thislist)
 # [50, 65, 23, 82, 100]
 
+# Sort is Case sensitive
 thislist = ["banana", "Orange", "Kiwi", "cherry"]
 thislist.sort()
 print(thislist)
 # ['Kiwi', 'Orange', 'banana', 'cherry']
 
+# Sort for Case insensitive
 thislist = ["banana", "Orange", "Kiwi", "cherry"]
 thislist.sort(key = str.lower)
 print(thislist)
 # ['banana', 'cherry', 'Kiwi', 'Orange']
 
+# Reverse
 thislist = ["banana", "Orange", "Kiwi", "cherry"]
 thislist.reverse()
 print(thislist)
 # ['cherry', 'Kiwi', 'Orange', 'banana']
 
+# Copy
 thislist = ["apple", "banana", "cherry"]
 mylist = thislist.copy()
 print(mylist)
@@ -175,22 +188,26 @@ mylist[0] = "kiwi"
 print(thislist)
 # ['kiwi', 'banana', 'cherry']
 
+# Copy with List method
 thislist = ["apple", "banana", "cherry"]
 mylist = list(thislist)
 print(mylist)
 # ['apple', 'banana', 'cherry']
 
+# Copy with :(Slice operator)
 thislist = ["apple", "banana", "cherry"]
 mylist = thislist[:]
 print(mylist)
 # ['apple', 'banana', 'cherry']
 
+# Join
 list1 = ["a", "b", "c"]
 list2 = [1, 2, 3]
 list3 = list1 + list2
 print(list3)
 # ['a', 'b', 'c', 1, 2, 3]
 
+# Append
 list1 = ["a", "b" , "c"]
 list2 = [1, 2, 3]
 for x in list2:
@@ -204,16 +221,31 @@ list1.append(list2)
 print(list1)
 # ['a', 'b', 'c', [1, 2, 3]]
 
+# Extend
 list1 = ["a", "b" , "c"]
 list2 = [1, 2, 3]
 list1.extend(list2)
 print(list1)
 # ['a', 'b', 'c', 1, 2, 3]
 
+# Count
 list1 = ["a", "b" , "c", "a", "b"]
 print(list1.count("a"))
 # 2
 
+# Index
 list1 = ["a", "b" , "c", "a", "b"]
 print(list1.index("a"))
 # 0
+
+# Slice index includes the left one, not the right one.
+list1 = [0,1,2,3,4,5,6,7,8,9,10]
+print(list1[2:6])
+
+# Multiply Lists
+list2 = [0]*9
+print(list2)
+
+# List can have multiple datatypes in it
+list3 = [False, 0 , 1, "Hi", [1,2,3], {"Hi", "I"}, (1,2)]
+print(list3)

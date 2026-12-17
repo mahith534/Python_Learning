@@ -1,3 +1,4 @@
+# Function to import, for modules
 def greeting(name):
   print("Hello, " + name)
 

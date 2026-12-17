@@ -197,3 +197,132 @@ for x in thisdict.values():# Similarly keys, items can also be used.
 # Mustang
 # 1964
 
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+mydict = thisdict.copy()
+print(mydict)
+# {'brand': 'Ford', 'model': 'Mustang', 'year': 1964}
+
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+mydict = dict(thisdict)
+print(mydict)
+# {'brand': 'Ford', 'model': 'Mustang', 'year': 1964}
+
+# Nested Dictionaries 
+myfamily = {
+  "child1" : {
+    "name" : "Emil",
+    "year" : 2004
+  },
+  "child2" : {
+    "name" : "Tobias",
+    "year" : 2007
+  },
+  "child3" : {
+    "name" : "Linus",
+    "year" : 2011
+  }
+}
+
+# Alternate Definition
+child1 = {
+  "name" : "Emil",
+  "year" : 2004
+}
+child2 = {
+  "name" : "Tobias",
+  "year" : 2007
+}
+child3 = {
+  "name" : "Linus",
+  "year" : 2011
+}
+
+myfamily = {
+  "child1" : child1,
+  "child2" : child2,
+  "child3" : child3
+}
+
+# Accessing in Nested Dictionaries
+print(myfamily["child2"]["name"])
+# Tobias
+
+for x, obj in myfamily.items():
+  print(x)
+
+  for y in obj:
+    print(y + ':', obj[y])
+# child1
+# name: Emil
+# year: 2004
+# child2
+# name: Tobias
+# year: 2007
+# child3
+# name: Linus
+# year: 2011
+
+# Dictionary methods
+user = {"name": "Aarav", "age": 25}
+user.clear()
+print(user)
+# {}
+
+original = {"a": 1, "b": 2}
+duplicate = original.copy()
+print(duplicate)
+# {'a': 1, 'b': 2}
+
+keys = ["math", "science", "english"]
+marks = dict.fromkeys(keys, 0)
+print(marks) 
+# {'math': 0, 'science': 0, 'english': 0}
+
+car = {"brand": "Tata", "model": "Nexon"}
+print(car.get("brand"))          
+# Output: Tata
+print(car.get("color", "White"))
+# Output: White is the default value to print if color is not found, if default isn't given, it will return KeyError
+
+scores = {"alice": 90, "bob": 85}
+removed = scores.pop("bob")
+print(removed)  
+# 85
+print(scores)   
+# {'alice': 90}
+
+stack = {"first": 1, "second": 2}
+last_item = stack.popitem()
+print(last_item)  
+# ('second', 2)
+print(stack)     
+# {'first': 1}
+
+settings = {"theme": "dark"}
+settings.setdefault("notifications", True)
+print(settings)  
+# {'theme': 'dark', 'notifications': True}
+
+settings = {"theme": "dark", "notifications": False}
+settings.setdefault("notifications", False)
+print(settings)
+# If the key already exists it returns the value
+
+profile = {"name": "Diya", "city": "Hyderabad"}
+profile.update({"city": "Bengaluru", "role": "Developer"})
+print(profile)
+# {'name': 'Diya', 'city': 'Bengaluru', 'role': 'Developer'}
+
+inventory = {"apples": 10, "bananas": 20}
+print(list(inventory.values()))  
+# [10, 20]
+
+
