@@ -9,7 +9,7 @@
 - [x] Packages
 - [x] If, Else, Elif
 - [x] Loops
-- [ ] Lists
+- [x] Lists
 - [ ] Dictionaries
 - [ ] Tuple and Set
 - [ ] Functions

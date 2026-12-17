@@ -32,3 +32,188 @@ print(mylist)
 
 print(mylist[1:2])
 # ['blackcurrant']
+
+thislist = ["apple", "banana", "cherry"]
+thislist[1:3] = ["watermelon"]
+print(thislist)
+# ['apple', 'watermelon']
+
+thislist = ["apple", "banana", "cherry"]
+thislist.insert(2, "watermelon")
+print(thislist)
+# ['apple', 'banana', 'watermelon', 'cherry']
+
+thislist = ["apple", "banana", "cherry"]
+thislist.append("orange")
+print(thislist)
+# ['apple', 'banana', 'cherry', 'orange']
+
+thislist = ["apple", "banana", "cherry"]
+thislist.insert(1, "orange")
+print(thislist)
+# ['apple', 'orange', 'banana', 'cherry']
+
+thislist = ["apple", "banana", "cherry"]
+tropical = ["mango", "pineapple", "papaya"]
+thislist.extend(tropical)
+print(thislist)
+# ['apple', 'banana', 'cherry', 'mango', 'pineapple', 'papaya']
+
+thislist = ["apple", "banana", "cherry"]
+thistuple = ("kiwi", "orange")
+thislist.extend(thistuple)
+print(thislist)
+# ['apple', 'banana', 'cherry', 'kiwi', 'orange']
+
+thislist = ["apple", "banana", "cherry", "banana", "kiwi"]
+thislist.remove("banana")
+print(thislist)
+# ['apple', 'cherry', 'banana', 'kiwi']
+
+thislist = ["apple", "banana", "cherry"]
+thislist.pop(1)
+print(thislist)
+# ['apple', 'cherry']
+
+thislist = ["apple", "banana", "cherry"]
+thislist.pop()
+print(thislist)
+# ['apple', 'banana']
+
+thislist = ["apple", "banana", "cherry"]
+del thislist[0]
+print(thislist)
+# ['banana', 'cherry']
+del thislist
+try:
+  print(thislist)
+except NameError:
+  print("thislist is not defined")
+# thislist is not defined
+
+thislist = ["apple", "banana", "cherry"]
+thislist.clear()
+print(thislist)
+# []
+
+thislist = ["apple", "banana", "cherry"]
+for x in thislist:
+  print(x)
+# apple
+# banana
+# cherry
+
+thislist = ["apple", "banana", "cherry"]
+for i in range(len(thislist)):
+  print(thislist[i])
+# apple
+# banana
+# cherry
+
+thislist = ["apple", "banana", "cherry"]
+i = 0
+while i < len(thislist):
+  print(thislist[i])
+  i = i + 1
+# apple
+# banana
+# cherry
+
+thislist = ["apple", "banana", "cherry"]
+[print(x) for x in thislist]
+# apple
+# banana
+# cherry
+
+fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+newlist = [x for x in fruits if "a" in x]
+print(newlist)
+# ['apple', 'banana', 'mango']
+
+thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
+thislist.sort()
+print(thislist)
+# ['banana', 'kiwi', 'mango', 'orange', 'pineapple']
+
+thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
+thislist.sort(reverse = True)
+print(thislist)
+# ['pineapple', 'orange', 'mango', 'kiwi', 'banana']
+
+def myfunc(n):
+  return abs(n - 50)
+
+thislist = [100, 50, 65, 82, 23]
+thislist.sort(key = myfunc)
+print(thislist)
+# [50, 65, 23, 82, 100]
+
+thislist = ["banana", "Orange", "Kiwi", "cherry"]
+thislist.sort()
+print(thislist)
+# ['Kiwi', 'Orange', 'banana', 'cherry']
+
+thislist = ["banana", "Orange", "Kiwi", "cherry"]
+thislist.sort(key = str.lower)
+print(thislist)
+# ['banana', 'cherry', 'Kiwi', 'Orange']
+
+thislist = ["banana", "Orange", "Kiwi", "cherry"]
+thislist.reverse()
+print(thislist)
+# ['cherry', 'Kiwi', 'Orange', 'banana']
+
+thislist = ["apple", "banana", "cherry"]
+mylist = thislist.copy()
+print(mylist)
+# ['apple', 'banana', 'cherry']
+
+# If we use assignment operator to copy a list, any changes made to the new list will also be made to the original list.
+thislist = ["apple", "banana", "cherry"]
+mylist = thislist
+mylist[0] = "kiwi"
+print(thislist)
+# ['kiwi', 'banana', 'cherry']
+
+thislist = ["apple", "banana", "cherry"]
+mylist = list(thislist)
+print(mylist)
+# ['apple', 'banana', 'cherry']
+
+thislist = ["apple", "banana", "cherry"]
+mylist = thislist[:]
+print(mylist)
+# ['apple', 'banana', 'cherry']
+
+list1 = ["a", "b", "c"]
+list2 = [1, 2, 3]
+list3 = list1 + list2
+print(list3)
+# ['a', 'b', 'c', 1, 2, 3]
+
+list1 = ["a", "b" , "c"]
+list2 = [1, 2, 3]
+for x in list2:
+  list1.append(x)
+print(list1)
+# ['a', 'b', 'c', 1, 2, 3]
+
+list1 = ["a", "b" , "c"]
+list2 = [1, 2, 3]
+list1.append(list2)
+print(list1)
+# ['a', 'b', 'c', [1, 2, 3]]
+
+list1 = ["a", "b" , "c"]
+list2 = [1, 2, 3]
+list1.extend(list2)
+print(list1)
+# ['a', 'b', 'c', 1, 2, 3]
+
+list1 = ["a", "b" , "c", "a", "b"]
+print(list1.count("a"))
+# 2
+
+list1 = ["a", "b" , "c", "a", "b"]
+print(list1.index("a"))
+# 0
