@@ -88,6 +88,7 @@ del b
 # Garbage Collection
 import gc
 print(gc.isenabled())
+# True
 gc.collect() # Manually trigger garbage collection.
 gc.get_count() # Get the current collection counters.
 gc.get_threshold() # Get the automatic collection thresholds.
@@ -99,3 +100,20 @@ gc.enable() # Enable
 # Most objects become unnecessary shortly after they are created. Objects that survive longer are more likely to continue surviving.
 # Before 3.14: Gen 0(Newly tracked) - Young, Gen 1(Obj that survived collections) - Middle, Gen 2(Collected least frequently) - Old
 # From 3.14: Gen 0 and Gen 2
+# CPython's reference counting handles many objects immediately
+# Cyclic GC handles unreachable reference cycles.
+print(hasattr(gc, "collect"))
+# True
+print(callable(gc.collect))
+# True
+
+print("Default:", gc.get_threshold())
+# Default: (2000, 10, 10)
+gc.set_threshold(50000, 20, 20)
+print("Updated:", gc.get_threshold())
+# Updated: (50000, 20, 20)
+
+# th0, th1, th2 is the set limit for gen 0, 1, and 2. (total new objects allocated) - (total objects freed). When this count reaches th0, Python scans Gen0 for reference cycles.
+# Once gen0 reference cycles hit th1 times, gen 1 is scanned. Once gen1 reference cycles hit th2 times, gen 2 is scanned.
+
+# Increasing thresholds, scan runs less often. Decreasing causes scans to run more often.

@@ -15,4 +15,11 @@
 - [x] Functions
 - [x] args and kwargs
 - [x] Exception Handling
-- [ ] Memory Management
+- [x] Memory Management
+- [x] Funcitonal Programming
+- [ ] Lambda Functions
+- [ ] map, filter, reduce
+- [ ] Recursion
+- [ ] Iterator and enumerate
+- [ ] Generators
+- [ ] Decorators
