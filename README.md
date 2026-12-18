@@ -10,9 +10,9 @@
 - [x] If, Else, Elif
 - [x] Loops
 - [x] Lists
-- [ ] Dictionaries
-- [ ] Tuple and Set
-- [ ] Functions
-- [ ] args and kwargs
-- [ ] Exception Handling
+- [x] Dictionaries
+- [x] Tuple and Set
+- [x] Functions
+- [x] args and kwargs
+- [x] Exception Handling
 - [ ] Memory Management
