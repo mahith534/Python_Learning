@@ -98,6 +98,7 @@ print(total)
 # Composes functions	     |   Combines objects and methods
 # Minimizes side effects	 |   Side effects can be managed through objects
 # Functions are central	     |   Classes and objects are central
+
 # Python has both, so we combine
 # It is useful for:
 # Data processing pipelines. Transforming large collections of data. Writing reusable business logic. Testing and debugging.

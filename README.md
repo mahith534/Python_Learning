@@ -17,9 +17,9 @@
 - [x] Exception Handling
 - [x] Memory Management
 - [x] Funcitonal Programming
-- [ ] Lambda Functions
-- [ ] map, filter, reduce
-- [ ] Recursion
-- [ ] Iterator and enumerate
-- [ ] Generators
-- [ ] Decorators
+- [x] Lambda Functions
+- [x] map, filter, reduce
+- [x] Recursion
+- [x] Iterator and enumerate
+- [x] Generators
+- [x] Decorators
