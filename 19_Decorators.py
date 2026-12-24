@@ -1,3 +1,16 @@
+# Function Wrappers
+def greet():
+    print("Hello!")
+
+def wrapper(func):
+    print("Before function execution")
+    func()
+    print("After function execution")
+
+wrapper(greet)
+# Before function execution
+# Hello!
+# After function execution
 # A decorator is a function that takes another function as input and returns a new function.
 # Define the decorator first, then apply it with @decorator_name above the function.
 # changecase function takes func as input and returns a func as output
