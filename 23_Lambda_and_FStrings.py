@@ -36,6 +36,8 @@ print(f"Population: {population:,}")
 # Width and alignment: :<10 left, :>10 right, :^10 centered
 print(f"[{'left':<10}]")
 # [left      ]
+print(f"[{'left':<12}]")
+# [left        ]
 print(f"[{'right':>10}]")
 # [     right]
 print(f"[{'mid':^10}]")
@@ -51,6 +53,8 @@ print(f"{'hi'!r}")
 
 # Self-documenting expressions (Python 3.8+): shows the expression and its value
 width = 4
+print(f"{width * 2}")
+# 8
 print(f"{width * 2=}")
 # width * 2=8
 
