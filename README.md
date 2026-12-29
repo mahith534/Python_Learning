@@ -23,3 +23,21 @@
 - [x] Iterator and enumerate
 - [x] Generators
 - [x] Decorators
+- [x] Intro to RegEx
+- [x] Finding Text Patterns
+- [x] Pattern Matching
+- [x] Character Classes
+- [x] Anchors
+- [x] Common Symbols
+- [x] Pythonic Loops
+- [x] List Comprehensions
+- [x] Lambda and F Strings
+- [x] Writing Comments
+- [x] PEP8 Basics
+- [x] PyLint
+- [x] Type Checking
+- [x] File Handling
+- [x] CSV and JSON
+- [ ] External Libraries
+- [ ] OOP
+- [ ] Unit Testing
