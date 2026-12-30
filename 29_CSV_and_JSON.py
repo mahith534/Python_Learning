@@ -6,7 +6,7 @@ import json
 import os
 
 # PART 1: CSV
-# newline="" stops extra blank lines from appearing on Windows
+# newline="" stops extra blank lines from appearing on Windows, without it the file will have empty lines after each row.
 rows = [
     ["name", "age"],
     ["Sally", 31],

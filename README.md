@@ -38,6 +38,6 @@
 - [x] Type Checking
 - [x] File Handling
 - [x] CSV and JSON
-- [ ] External Libraries
+- [x] External Libraries
 - [ ] OOP
 - [ ] Unit Testing
