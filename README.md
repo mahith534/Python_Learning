@@ -39,5 +39,5 @@
 - [x] File Handling
 - [x] CSV and JSON
 - [x] External Libraries
-- [ ] OOP
+- [x] OOP
 - [ ] Unit Testing
